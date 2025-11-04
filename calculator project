@@ -1,0 +1,42 @@
+#define _CRT_SECURE_NO_WARNINGS
+#include<stdio.h>
+int add(int a, int b);
+int sub(int a, int b);
+int mul(int a, int b);
+float div(int a, int b);
+int main() {
+	int a, b;int choice;
+	printf("enter the number\n:");
+	scanf("%d", &a);
+	printf("enter the number\n:");
+	scanf("%d", &b);
+	printf("enter your choice(1-4)\n:");
+	scanf("%d\n", &choice);
+	switch (choice) {
+	case 1:
+		printf("sum=%d\n", add(a, b));
+		break;
+	case 2:
+		printf("result=%d\n", sub(a, b));
+		break;
+	case 3:
+		printf("product=%d\n", mul(a, b));
+		break;
+	case 4:
+		printf("qoutient=%.2f\n", div(a, b));
+		break;
+}
+return 0;
+}
+int add(int a, int b) {
+	return a + b;
+}
+int sub(int a, int b) {
+	return a - b;
+}
+int mul(int a, int b) {
+	return a * b;
+}
+float div(int a, int b) {
+	return a / b;
+}
